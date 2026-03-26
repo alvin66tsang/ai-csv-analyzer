@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+langchain-experimental
+langsmith
+pandas
+streamlit
+python-dotenv
+tabulate
